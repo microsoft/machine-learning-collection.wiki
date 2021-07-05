@@ -1,6 +1,7 @@
 - ICML
 - NeurIPS
 - KDD
+    - [a](https://axa.biopapyrus.jp/machine-learning/svm/kernel-svm.html)
 - AAAI
 - UAI
 - PyCon
