@@ -2,6 +2,8 @@
 - NeurIPS
 - KDD
     - [From Graph to Knowledge Graph - KDD 2019 Hands-on Tutorial](https://github.com/graph-knowledgegraph/KDD2019-HandsOn-Tutorial)
+    - [KDD 2020 Tutorial on Online User Engagement](https://onlineuserengagement.github.io/)
+    - [KDD 2020: Hands on Tutorials: Deep Speed -System optimizations enable training deep learning models](https://www.youtube.com/watch?v=czgA-MbAdvA)
 - AAAI
 - UAI
 - PyCon
