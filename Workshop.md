@@ -8,5 +8,6 @@
     - [KDD 2020: Hands-on Tutorials: Intelligible and Explainable Machine Learning-Best Practices](https://www.youtube.com/watch?v=gjJIHIIbbok)
     - [Causal Inference and Machine Learning in Practice with EconML and CausalML](https://causal-machine-learning.github.io/kdd2021-tutorial/)
 - AAAI
+    - [AAAI 2020 Tutorial – Guidelines for Human-AI Interaction](https://www.microsoft.com/en-us/research/project/guidelines-for-human-ai-interaction/articles/aaai-2020-tutorial-guidelines-for-human-ai-interaction/)
 - UAI
 - PyCon
