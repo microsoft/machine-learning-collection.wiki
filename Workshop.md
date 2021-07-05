@@ -4,6 +4,9 @@
     - [From Graph to Knowledge Graph - KDD 2019 Hands-on Tutorial](https://github.com/graph-knowledgegraph/KDD2019-HandsOn-Tutorial)
     - [KDD 2020 Tutorial on Online User Engagement](https://onlineuserengagement.github.io/)
     - [KDD 2020: Hands on Tutorials: Deep Speed -System optimizations enable training deep learning models](https://www.youtube.com/watch?v=czgA-MbAdvA)
+    - [In Search For A Cure: Recommendation with Knowledge Graph on CORD-19](https://kdd2020tutorial.github.io/cord19recommender/)
+    - [KDD 2020: Hands-on Tutorials: Intelligible and Explainable Machine Learning-Best Practices](https://www.youtube.com/watch?v=gjJIHIIbbok)
+    - [Causal Inference and Machine Learning in Practice with EconML and CausalML](https://causal-machine-learning.github.io/kdd2021-tutorial/)
 - AAAI
 - UAI
 - PyCon
