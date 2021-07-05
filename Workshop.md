@@ -1,7 +1,7 @@
 - ICML
 - NeurIPS
 - KDD
-    - [a](https://axa.biopapyrus.jp/machine-learning/svm/kernel-svm.html)
+    - [From Graph to Knowledge Graph - KDD 2019 Hands-on Tutorial](https://github.com/graph-knowledgegraph/KDD2019-HandsOn-Tutorial)
 - AAAI
 - UAI
 - PyCon
