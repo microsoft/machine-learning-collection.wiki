@@ -7,6 +7,7 @@
     - [In Search For A Cure: Recommendation with Knowledge Graph on CORD-19](https://kdd2020tutorial.github.io/cord19recommender/)
     - [KDD 2020: Hands-on Tutorials: Intelligible and Explainable Machine Learning-Best Practices](https://www.youtube.com/watch?v=gjJIHIIbbok)
     - [Causal Inference and Machine Learning in Practice with EconML and CausalML](https://causal-machine-learning.github.io/kdd2021-tutorial/)
+    - [KDD 2021 Tutorial - Language Scaling: Applications, Challenges and Approach](https://languagescalingkdd.github.io/)
 - AAAI
     - [AAAI 2020 Tutorial – Guidelines for Human-AI Interaction](https://www.microsoft.com/en-us/research/project/guidelines-for-human-ai-interaction/articles/aaai-2020-tutorial-guidelines-for-human-ai-interaction/)
     - [AAAI 2019 tutorial - End-to-end goal-oriented question answering systems](https://www.slideshare.net/QiHe2/aaai-2019-tutorial-endtoend-goaloriented-question-answering-systems)
