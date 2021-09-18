@@ -6,6 +6,7 @@
     - [KDD 2020: Hands on Tutorials: Deep Speed -System optimizations enable training deep learning models](https://www.youtube.com/watch?v=czgA-MbAdvA)
     - [KDD 2020: In Search For A Cure: Recommendation with Knowledge Graph on CORD-19](https://kdd2020tutorial.github.io/cord19recommender/)
     - [KDD 2020: Hands-on Tutorials - Intelligible and Explainable Machine Learning-Best Practices](https://www.youtube.com/watch?v=gjJIHIIbbok)
+    - [KDD 2020:Deep Learning for Search and Recommender Systems in Practice](https://sites.google.com/view/kdd20tutorial-deepsnr/home) 
     - [KDD 2021: Causal Inference and Machine Learning in Practice with EconML and CausalML](https://causal-machine-learning.github.io/kdd2021-tutorial/)
     - [KDD 2021: Tutorial - Language Scaling: Applications, Challenges and Approach](https://languagescalingkdd.github.io/)
     - [KDD 2021: Workshop - AIoT Workshop Program](https://aiotworkshop.github.io/program.html)
