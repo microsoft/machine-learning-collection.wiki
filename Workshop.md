@@ -15,3 +15,5 @@
     - [AAAI 2019 tutorial - End-to-end goal-oriented question answering systems](https://www.slideshare.net/QiHe2/aaai-2019-tutorial-endtoend-goaloriented-question-answering-systems)
 - UAI
 - PyCon
+- Microsoft
+    - [Microsoft Research Summit 2021](https://researchsummit.microsoft.com/home_public)
