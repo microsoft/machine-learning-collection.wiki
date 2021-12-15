@@ -17,3 +17,5 @@
 - PyCon
 - Microsoft
     - [Microsoft Research Summit 2021](https://researchsummit.microsoft.com/home_public)
+- Other
+    - [SciPy 2021 Tutorial Fairness in AI systems: From social context to practice using Fairlearn](https://github.com/fairlearn/talks/tree/main/2021_scipy_tutorial)
